@@ -34,5 +34,4 @@ htmlcov/
 # Exclude data and assignment folders
 data/
 assignment1-basics/
-cs336/
-l1-tokenization/
+
